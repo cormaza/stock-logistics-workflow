@@ -1,0 +1,4 @@
+---Models in module 'stock_no_negative'---
+---Fields in module 'stock_no_negative'---
+---XML records in module 'stock_no_negative'---
+---nothing has changed in this module--

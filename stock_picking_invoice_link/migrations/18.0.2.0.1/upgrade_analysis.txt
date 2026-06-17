@@ -1,0 +1,4 @@
+---Models in module 'stock_picking_invoice_link'---
+---Fields in module 'stock_picking_invoice_link'---
+---XML records in module 'stock_picking_invoice_link'---
+---nothing has changed in this module--

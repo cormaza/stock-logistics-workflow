@@ -1,0 +1,4 @@
+---Models in module 'stock_picking_show_return'---
+---Fields in module 'stock_picking_show_return'---
+---XML records in module 'stock_picking_show_return'---
+---nothing has changed in this module--

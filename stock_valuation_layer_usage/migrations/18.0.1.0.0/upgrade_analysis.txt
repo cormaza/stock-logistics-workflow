@@ -1,0 +1,5 @@
+---Models in module 'stock_valuation_layer_usage'---
+---Fields in module 'stock_valuation_layer_usage'---
+---XML records in module 'stock_valuation_layer_usage'---
+NEW ir.ui.view: stock_valuation_layer_usage.stock_valuation_layer_usage_list
+DEL ir.ui.view: stock_valuation_layer_usage.stock_valuation_layer_usage_tree
